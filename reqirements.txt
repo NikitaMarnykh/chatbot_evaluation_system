@@ -1,0 +1,6 @@
+pydantic==2.14.4
+pydantic-settings==2.16.4
+fastapi==0.168.1
+langchain-core==1.9.5
+langchain-openai==1.8.11
+uvicorn==0.58.0
